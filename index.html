@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HavenKeys Lagos — Luxury Short-Lets &amp; Real Estate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ZEVRIONIS Demo Top Bar -->
+  <div class="demo-banner">
+    <span>REAL ESTATE &amp; SHORT-LET DEMO · Built by <strong>ZEVRIONIS</strong></span>
+    <div class="demo-banner-actions">
+      <button type="button" id="openOwnerModalBtn" class="owner-access-btn">🔒 Agent / Owner Portal</button>
+      <a href="https://wa.me/message/5ZYHBNJBEVUPJ1" target="_blank" rel="noopener">Build Yours ↗</a>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="header">
+    <a href="#" class="brand">
+      <span class="brand-icon">🏛️</span>
+      <div>
+        <strong>HavenKeys</strong>
+        <small>Lagos Luxury Realty &amp; Stays</small>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <a href="#listings">Properties</a>
+      <a href="#services">Why HavenKeys</a>
+      <a href="#location">Office &amp; Map</a>
+    </nav>
+
+    <a href="#listings" class="header-cta">Book Stay / Inspection</a>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="pill">VERIFIED LAGOS PROPERTIES · SHORT-LETS &amp; SALES</span>
+      <h1>Curated Homes, Waterfront Short-Lets &amp; Prime Investments.</h1>
+      <p>
+        Book serviced short-let apartments in Lekki, Ikoyi, and Victoria Island with instant cost calculation,
+        or schedule private inspections for verified residential and commercial properties.
+      </p>
+      <div class="hero-actions">
+        <a href="#listings" class="btn-primary">Explore Listings ↓</a>
+        <a href="#location" class="btn-secondary">Visit Our Office</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Property Listings Section -->
+  <section id="listings" class="section">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">AVAILABLE PORTFOLIO</span>
+        <h2>Featured Properties &amp; Short-Lets</h2>
+      </div>
+
+      <div class="filter-controls">
+        <input type="search" id="locationSearch" class="search-box" placeholder="Search Lekki, Ikoyi, VI..." />
+        <div class="category-tabs" id="categoryTabs">
+          <button class="tab-btn active" data-type="All">All</button>
+          <button class="tab-btn" data-type="Short-Let">Short-Lets</button>
+          <button class="tab-btn" data-type="For Sale">For Sale</button>
+          <button class="tab-btn" data-type="Annual Rent">Annual Rent</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="property-grid" id="propertyGrid"></div>
+  </section>
+
+  <!-- Services / Value Props -->
+  <section id="services" class="section">
+    <div class="section-head centered">
+      <span class="eyebrow">SEAMLESS REAL ESTATE EXPERIENCE</span>
+      <h2>Built for Guests, Buyers &amp; Landlords</h2>
+      <p>Transparent pricing, verified titles, and 24/7 concierge support across Lagos.</p>
+    </div>
+
+    <div class="zones-grid">
+      <article class="zone-card">
+        <span class="zone-tag">SERVICED SHORT-LETS</span>
+        <h3>24/7 Power &amp; High-Speed Wi-Fi</h3>
+        <p>Hotel-grade housekeeping, gated estate security, and instant nightly rate calculation.</p>
+        <strong>From ₦85,000 / night</strong>
+      </article>
+
+      <article class="zone-card featured-zone">
+        <span class="zone-tag">VERIFIED TITLES</span>
+        <h3>Governor's Consent &amp; C of O</h3>
+        <p>Every property listed for sale undergoes strict legal and land registry due diligence.</p>
+        <strong>Zero Hidden Agency Fees</strong>
+      </article>
+
+      <article class="zone-card">
+        <span class="zone-tag">PRIVATE INSPECTIONS</span>
+        <h3>Same-Day Physical or Video Tours</h3>
+        <p>Diaspora buyer? Book a live video walkthrough or an in-person inspection in minutes.</p>
+        <strong>Mon – Sat Scheduling</strong>
+      </article>
+    </div>
+  </section>
+
+  <!-- Google Map & Office Contact -->
+  <section id="location" class="section">
+    <div class="location-grid">
+      <div class="contact-box">
+        <span class="eyebrow">OFFICE &amp; CONCIERGE DESK</span>
+        <h2>Visit HavenKeys Lagos</h2>
+        <p class="contact-intro">Property acquisitions, short-let check-ins, and landlord onboarding.</p>
+
+        <div class="info-item">
+          <strong>📍 Head Office</strong>
+          <p>22 Adeola Odeku Street, Victoria Island, Lagos, Nigeria</p>
+        </div>
+
+        <div class="info-item">
+          <strong>📞 Direct Line &amp; WhatsApp Concierge</strong>
+          <p><a href="https://wa.me/2348140987265" target="_blank" rel="noopener">+234 814 098 7265</a></p>
+        </div>
+
+        <div class="info-item">
+          <strong>✉️ Email Enquiries</strong>
+          <p><a href="mailto:zevrionis@gmail.com">zevrionis@gmail.com</a></p>
+        </div>
+
+        <div class="info-item">
+          <strong>🕒 Inspection &amp; Office Hours</strong>
+          <p>Monday – Saturday: 8:30 AM – 6:30 PM (24/7 Short-Let Check-In)</p>
+        </div>
+      </div>
+
+      <div class="map-frame">
+        <iframe
+          title="HavenKeys Office Location Map"
+          src="https://www.google.com/maps?q=Adeola%20Odeku%20Street%20Victoria%20Island%20Lagos&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 HavenKeys Lagos · Built by <strong>ZEVRIONIS</strong> (<a href="mailto:zevrionis@gmail.com">zevrionis@gmail.com</a>)</p>
+  </footer>
+
+  <!-- BOOKING / INSPECTION CALCULATOR DRAWER -->
+  <div class="drawer-backdrop" id="bookingDrawer" hidden>
+    <aside class="booking-drawer">
+      <div class="drawer-head">
+        <h3 id="drawerTitle">Book Stay / Inspection</h3>
+        <button type="button" class="close-btn" id="closeBookingBtn">×</button>
+      </div>
+
+      <div id="selectedPropertyPreview" class="selected-prop-box"></div>
+
+      <form class="checkout-box" id="bookingForm">
+        <label>Your Full Name
+          <input type="text" id="clientName" placeholder="e.g., Chisom Nwosu" required />
+        </label>
+
+        <label>Phone / WhatsApp Number
+          <input type="tel" id="clientPhone" placeholder="e.g., 0803 123 4567" required />
+        </label>
+
+        <!-- Dynamic Fields for Short-Let vs Sale/Rent -->
+        <div id="shortLetFields">
+          <div class="form-grid-2">
+            <label>Check-In Date
+              <input type="date" id="checkInDate" />
+            </label>
+            <label>Number of Nights
+              <input type="number" id="numNights" min="1" max="60" value="2" />
+            </label>
+          </div>
+        </div>
+
+        <div id="inspectionFields" hidden>
+          <div class="form-grid-2">
+            <label>Preferred Inspection Date
+              <input type="date" id="inspectionDate" />
+            </label>
+            <label>Tour Type
+              <select id="tourType">
+                <option value="In-Person Physical Tour">In-Person Physical Tour</option>
+                <option value="Live WhatsApp Video Tour">Live WhatsApp Video Tour</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="totals" id="costBreakdownBox"></div>
+
+        <button type="submit" class="btn-whatsapp full">Confirm &amp; Send on WhatsApp →</button>
+      </form>
+    </aside>
+  </div>
+
+  <!-- AUTO-LOCKING AGENT / OWNER PORTAL MODAL -->
+  <div class="modal-backdrop" id="ownerModal" hidden>
+    <div class="owner-modal">
+      <div class="drawer-head">
+        <h3>🔒 HavenKeys Agent &amp; Owner Portal</h3>
+        <button type="button" class="close-btn" id="closeOwnerBtn">×</button>
+      </div>
+
+      <!-- Step 1: PIN Gate -->
+      <div id="ownerLoginGate" class="pin-gate">
+        <p>Restricted workspace. Enter your PIN to view booking analytics, client leads, and property controls.</p>
+        <p class="pin-hint">Demo PINs: <strong>1234</strong> or <strong>1233</strong></p>
+        <form id="ownerPinForm" class="pin-form">
+          <input type="password" id="ownerPinInput" maxlength="6" placeholder="Enter PIN" required />
+          <button type="submit" class="btn-primary">Unlock Portal</button>
+        </form>
+        <p id="pinError" class="error-text"></p>
+      </div>
+
+      <!-- Step 2: Unlocked Agent Workspace -->
+      <div id="ownerWorkspace" hidden>
+        <div class="owner-tabs">
+          <button type="button" class="owner-tab active" data-otab="analytics">📊 Pipeline Analytics</button>
+          <button type="button" class="owner-tab" data-otab="leads">📋 Bookings &amp; Leads</button>
+          <button type="button" class="owner-tab" data-otab="properties">🏠 Manage Listings</button>
+          <div class="owner-utility-btns">
+            <button type="button" id="resetDemoBtn" class="reset-btn">Reset Demo</button>
+            <button type="button" id="lockOwnerBtn" class="lock-btn">Lock</button>
+          </div>
+        </div>
+
+        <!-- Tab 1: Analytics (Owner Only) -->
+        <div class="owner-panel" id="panel-analytics">
+          <div class="analytics-kpis">
+            <div class="a-kpi">
+              <span>BOOKING / DEAL PIPELINE</span>
+              <strong id="statPipeline">₦0</strong>
+            </div>
+            <div class="a-kpi">
+              <span>TOTAL INQUIRIES</span>
+              <strong id="statLeads">0</strong>
+            </div>
+            <div class="a-kpi">
+              <span>ACTIVE LISTINGS</span>
+              <strong id="statActive">0</strong>
+            </div>
+            <div class="a-kpi">
+              <span>BOOKED / SOLD</span>
+              <strong id="statClosed">0</strong>
+            </div>
+          </div>
+
+          <div class="chart-box">
+            <h4>Portfolio Value by Listing Type</h4>
+            <div id="categoryBars" class="bars-wrap"></div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Bookings & Inspection Leads -->
+        <div class="owner-panel" id="panel-leads" hidden>
+          <div id="ownerLeadsList" class="orders-list"></div>
+        </div>
+
+        <!-- Tab 3: Add / Edit Listings & Photos -->
+        <div class="owner-panel" id="panel-properties" hidden>
+          <form id="propertyForm" class="add-dish-form">
+            <h4 id="propFormTitle">Add New Property Listing</h4>
+            <input type="hidden" id="editPropId" />
+
+            <div class="form-grid-2">
+              <label>Property Title
+                <input type="text" id="propTitle" placeholder="e.g., 4-Bed Waterfront Duplex with Pool" required />
+              </label>
+              <label>Location / Neighborhood
+                <input type="text" id="propLocation" placeholder="e.g., Lekki Phase 1, Lagos" required />
+              </label>
+            </div>
+
+            <div class="form-grid-3">
+              <label>Listing Type
+                <select id="propType">
+                  <option value="Short-Let">Short-Let (Per Night)</option>
+                  <option value="For Sale">For Sale</option>
+                  <option value="Annual Rent">Annual Rent</option>
+                </select>
+              </label>
+              <label>Price (₦)
+                <input type="number" id="propPrice" min="10000" step="5000" placeholder="120000" required />
+              </label>
+              <label>Status
+                <select id="propStatus">
+                  <option value="Available">Available</option>
+                  <option value="Booked">Booked</option>
+                  <option value="Sold">Sold</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="form-grid-2">
+              <label>Specs (Beds · Baths · Parking)
+                <input type="text" id="propSpecs" placeholder="e.g., 3 Beds · 3.5 Baths · 24/7 Power" required />
+              </label>
+              <label>Photo URL (or upload below)
+                <input type="url" id="propImageUrl" placeholder="https://..." />
+              </label>
+            </div>
+
+            <label>Upload Property Photo From Device (Auto-Compressed)
+              <input type="file" id="propImageFile" accept="image/*" />
+            </label>
+
+            <div class="form-btns">
+              <button type="submit" class="btn-primary">Save Property</button>
+              <button type="button" class="btn-secondary" id="cancelEditBtn" hidden>Cancel Edit</button>
+            </div>
+          </form>
+
+          <div class="manage-list" id="ownerPropertyList"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
